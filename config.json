@@ -1,0 +1,10 @@
+{
+    "isFirstTime": true, 
+    "enableDefaults": false, 
+    "enableCloudSync": false, 
+    "enableLogs": false,
+    "setLogLevel": ["debug", "info", "warning", "critical", "error"],
+    "moveCmpressedToFolder": true, 
+    "enableNotifs": true,
+    "permaDelCmprsd": false
+}
